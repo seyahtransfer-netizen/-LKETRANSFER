@@ -22,7 +22,6 @@ const Footer = () => {
     <footer className="bg-dark text-white">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
-          {/* Logo and Description */}
           <div>
             <img src="/logo.png" alt="İlke Transfer Logo" className="h-16 mb-4" />
             <p className="text-gray-400 mb-4">
@@ -52,7 +51,6 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Menu Links */}
           <div>
             <h3 className="text-lg font-bold mb-4">Menü</h3>
             <ul className="space-y-2">
@@ -78,7 +76,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Service Links */}
           <div>
             <h3 className="text-lg font-bold mb-4">Hizmetler</h3>
             <ul className="space-y-2">
@@ -95,7 +92,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Info */}
           <div>
             <h3 className="text-lg font-bold mb-4">İletişim</h3>
             <ul className="space-y-3">
@@ -123,7 +119,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom Bar */}
         <div className="border-t border-gray-700 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm mb-4 md:mb-0">

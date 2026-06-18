@@ -71,7 +71,6 @@ const Vehicles = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
-          {/* Vehicle Image */}
           <div className="order-2 lg:order-1">
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-primary-dark to-primary rounded-2xl transform rotate-3"></div>
@@ -85,7 +84,6 @@ const Vehicles = () => {
             </div>
           </div>
 
-          {/* Vehicle Features */}
           <div className="order-1 lg:order-2">
             <h3 className="text-2xl md:text-3xl font-bold text-dark mb-6">
               Konfor ve Güvenlik Bir Arada
@@ -122,7 +120,6 @@ const Vehicles = () => {
           </div>
         </div>
 
-        {/* Additional Info */}
         <div className="bg-gradient-to-r from-primary-dark to-primary rounded-2xl p-8 md:p-12 text-white text-center">
           <h3 className="text-2xl md:text-3xl font-bold mb-4">
             Araç Filosu Hakkında

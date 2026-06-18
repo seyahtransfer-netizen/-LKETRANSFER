@@ -33,7 +33,6 @@ function App() {
             <Route path="/hizmetler" element={<ServicesPage />} />
             <Route path="/bolgeler" element={<RegionsPage />} />
             <Route path="/araclarimiz" element={<VehiclesPage />} />
-            {/* Dinamik sayfalar - tüm sitemap URL'lerini yakalar */}
             <Route path="/:slug" element={<DynamicPage />} />
             <Route path="/:category/:slug" element={<DynamicPage />} />
           </Routes>

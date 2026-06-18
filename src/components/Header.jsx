@@ -36,7 +36,6 @@ const Header = () => {
     <header className={`bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200 fixed top-0 left-0 right-0 z-50 transition-transform duration-300 ${isVisible ? 'translate-y-0' : '-translate-y-full'}`}>
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo and Brand */}
           <Link to="/" className="flex items-center space-x-2 hover:opacity-80 transition-opacity">
             <img src="/logo.png" alt="İlke Transfer Logo" className="h-10 md:h-12" />
             <div>
@@ -45,7 +44,6 @@ const Header = () => {
             </div>
           </Link>
 
-          {/* Desktop Menu */}
           <nav className="hidden lg:flex items-center space-x-6">
             {menuItems.map((item) => (
               item.href.startsWith('/#') ? (
@@ -68,7 +66,6 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Phone and CTA */}
           <div className="hidden lg:flex items-center space-x-4">
             <a href="tel:05369333901" className="text-primary-dark font-bold text-lg">
               0536 933 39 01
@@ -78,7 +75,6 @@ const Header = () => {
             </a>
           </div>
 
-          {/* Mobile Phone and Menu */}
           <div className="flex lg:hidden items-center space-x-3">
             <a href="tel:05369333901" className="flex items-center text-primary-dark hover:text-primary transition-colors">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
@@ -115,7 +111,6 @@ const Header = () => {
           </div>
         </div>
 
-        {/* Mobile Menu */}
         {isMenuOpen && (
           <nav className="lg:hidden pb-4">
             {menuItems.map((item) => (

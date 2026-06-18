@@ -3,7 +3,6 @@ import React from 'react';
 const Hero = () => {
   return (
     <section id="home" className="relative overflow-hidden min-h-screen lg:min-h-screen md:min-h-[70vh] sm:min-h-[60vh] flex items-center pt-20 md:pt-24 lg:pt-28">
-      {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0" style={{
@@ -17,7 +16,6 @@ const Hero = () => {
       <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
         <div className="grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
           
-          {/* Mobile Heading - First on Mobile */}
           <div className="lg:hidden order-1 text-white w-full">
             <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight drop-shadow-lg">
               7/24 Güvenilir ve Konforlu Taksi Hizmeti
@@ -27,7 +25,6 @@ const Hero = () => {
             </p>
           </div>
 
-          {/* Left Content - Desktop Only */}
           <div className="hidden lg:block text-white lg:order-1">
             <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight drop-shadow-lg">
               7/24 Güvenilir ve Konforlu Taksi Hizmeti
@@ -36,7 +33,6 @@ const Hero = () => {
               İstanbul içi, havalimanı ve şehirlerarası ulaşım ihtiyaçlarınız için hızlı, konforlu ve ekonomik transfer çözümleri sunuyoruz.
             </p>
 
-            {/* Phone Number Highlight - Desktop Only */}
             <div className="hidden lg:block bg-white/20 backdrop-blur-md border-2 border-white/40 rounded-2xl p-4 md:p-6 lg:p-8 mb-6 md:mb-8 shadow-2xl">
               <p className="text-xs md:text-sm text-gray-200 mb-1 md:mb-2">Hemen Arayın</p>
               <a 
@@ -47,7 +43,6 @@ const Hero = () => {
               </a>
             </div>
 
-            {/* CTA Buttons - Desktop Only */}
             <div className="hidden lg:flex flex-row flex-wrap gap-3 md:gap-4">
               <a
                 href="tel:05369333901"
@@ -72,9 +67,7 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Mobile CTA Section */}
           <div className="lg:hidden order-2 text-white w-full">
-            {/* Phone Number Highlight */}
             <div className="bg-white/20 backdrop-blur-md border-2 border-white/40 rounded-2xl p-4 mb-4 shadow-2xl">
               <p className="text-xs text-gray-200 mb-1">Hemen Arayın</p>
               <a 
@@ -85,7 +78,6 @@ const Hero = () => {
               </a>
             </div>
 
-            {/* CTA Buttons */}
             <div className="flex flex-col gap-3">
               <a
                 href="tel:05369333901"
@@ -110,7 +102,6 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right Content - Car Image */}
           <div className="relative order-3 lg:order-2">
             <div className="relative bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm rounded-2xl md:rounded-3xl p-4 md:p-6 lg:p-10 shadow-2xl border border-white/20">
               <img
@@ -133,7 +124,6 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Bottom Wave */}
       <div className="absolute bottom-0 left-0 right-0">
         <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full">
           <path d="M0 120L60 110C120 100 240 80 360 70C480 60 600 60 720 65C840 70 960 80 1080 85C1200 90 1320 90 1380 90L1440 90V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="white"/>

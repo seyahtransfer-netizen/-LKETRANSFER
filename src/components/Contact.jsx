@@ -13,7 +13,6 @@ const Contact = () => {
 
         <div className="max-w-4xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8">
-            {/* Phone */}
             <div className="card text-center">
               <div className="bg-primary-dark text-white p-4 rounded-lg mx-auto w-16 h-16 flex items-center justify-center mb-4">
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
@@ -30,7 +29,6 @@ const Contact = () => {
               </a>
             </div>
 
-            {/* WhatsApp */}
             <div className="card text-center">
               <div className="bg-green-600 text-white p-4 rounded-lg mx-auto w-16 h-16 flex items-center justify-center mb-4">
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
@@ -52,7 +50,6 @@ const Contact = () => {
               </a>
             </div>
 
-            {/* Service Area */}
             <div className="card text-center">
               <div className="bg-primary-dark text-white p-4 rounded-lg mx-auto w-16 h-16 flex items-center justify-center mb-4">
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
@@ -68,7 +65,6 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Map Placeholder */}
           <div className="mt-12 bg-gradient-to-br from-primary-dark to-primary rounded-2xl p-12 text-white text-center">
             <svg className="w-20 h-20 mx-auto mb-6 opacity-80" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
@@ -80,7 +76,6 @@ const Contact = () => {
           </div>
         </div>
 
-        {/* Mobile Fixed Bottom Buttons */}
         <div className="sm:hidden fixed bottom-0 left-0 right-0 bg-white shadow-lg border-t border-gray-200 z-40 flex">
           <a href="tel:05369333901" className="flex-1 flex items-center justify-center py-4 bg-primary-dark text-white font-semibold hover:bg-primary-darker transition-colors">
             <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">

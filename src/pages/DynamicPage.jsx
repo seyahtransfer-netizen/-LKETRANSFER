@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import routeData from '../data/all_routes.json';
@@ -16,10 +16,8 @@ const DynamicPage = () => {
   const generatePageData = () => {
     setLoading(true);
 
-    // URL'yi oluştur
     const fullSlug = category ? `${category}/${slug}` : slug;
 
-    // Route'u all_routes.json'dan bul
     const route = routeData.routes.find(r => r.slug === fullSlug);
 
     if (!route) {
@@ -28,7 +26,6 @@ const DynamicPage = () => {
       return;
     }
 
-    // Kategori bazlı içerik üret
     const content = generateContentByCategory(route);
 
     setPageData(content);
@@ -46,7 +43,6 @@ const DynamicPage = () => {
     const title = slugToTitle(route.slug);
     const category = route.category;
 
-    // Kategori bazlı şablonlar
     const templates = {
       district: {
         h1: `${title} Taksi ve Transfer Hizmetleri`,
@@ -184,11 +180,9 @@ const DynamicPage = () => {
       </Helmet>
 
       <div className="min-h-screen bg-gray-50 pt-20 pb-20 sm:pb-0">
-        {/* Hero Section */}
         <section className="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white py-12 md:py-20">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              {/* Logo */}
               <div className="text-center mb-8">
                 <img
                   src="/logo.png"
@@ -204,7 +198,6 @@ const DynamicPage = () => {
                 {pageData.intro}
               </p>
 
-              {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-2xl mx-auto">
                 <a
                   href="tel:05369333901"
@@ -231,7 +224,6 @@ const DynamicPage = () => {
           </div>
         </section>
 
-        {/* Car Image Section */}
         <section className="py-8 md:py-12 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
@@ -244,7 +236,6 @@ const DynamicPage = () => {
           </div>
         </section>
 
-        {/* Features Section */}
         <section className="py-12 md:py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
@@ -267,7 +258,6 @@ const DynamicPage = () => {
           </div>
         </section>
 
-        {/* Description Section */}
         <section className="py-12 md:py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
@@ -288,7 +278,6 @@ const DynamicPage = () => {
           </div>
         </section>
 
-        {/* CTA Section */}
         <section className="py-12 md:py-16 bg-gradient-to-br from-red-600 to-red-700 text-white">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6">
@@ -306,7 +295,6 @@ const DynamicPage = () => {
           </div>
         </section>
 
-        {/* Mobile Bottom Bar */}
         <div className="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-gray-200 shadow-2xl z-50 sm:hidden">
           <div className="flex">
             <a

@@ -5,7 +5,6 @@ const About = () => {
     <section id="about" className="py-20 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
-          {/* Left Content */}
           <div>
             <h2 className="section-title">Hakkımızda</h2>
             <p className="text-gray-700 text-lg mb-6 leading-relaxed">
@@ -39,7 +38,6 @@ const About = () => {
             </a>
           </div>
 
-          {/* Right Content - Image */}
           <div className="relative">
             <div className="bg-gradient-to-br from-primary-dark to-primary rounded-2xl p-8 shadow-2xl">
               <img
